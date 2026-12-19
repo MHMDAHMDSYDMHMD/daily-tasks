@@ -1,0 +1,20 @@
+{
+  "sections": [
+    {
+      "title": "دراسة الدين",
+      "tasks": [
+        { "id": "deen-quran", "text": "حفظ ومراجعة ورد القرآن الكريم" }
+      ]
+    },
+    {
+      "title": "مجال البرمجة / ASP.NET Core",
+      "tasks": [
+        { "id": "code-day", "text": "مهمة اليوم في ASP.NET Core" }
+      ]
+    },
+    {
+      "title": "مهمات اليوم",
+      "tasks": []
+    }
+  ]
+}
