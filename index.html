@@ -40,6 +40,7 @@
 <main id="app"><div class="hint">اضغط على أي مهمة لتعليمها كمكتملة</div></main>
 <script>
 (function(){
+  var DATA_URL = 'https://raw.githubusercontent.com/MHMDAHMDSYDMHMD/daily-tasks/main/tasks.json';
   var FALLBACK = {"sections":[{"title":"دراسة الدين","tasks":[{"id":"deen-quran","text":"حفظ ومراجعة ورد القرآن الكريم"}]},{"title":"مجال البرمجة / ASP.NET Core","tasks":[{"id":"code-day","text":"مهمة اليوم في ASP.NET Core"}]},{"title":"مهمات اليوم","tasks":[]}]};
   function pad(n){ return (n<10?'0':'')+n; }
   function todayStr(){ var d=new Date(); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
@@ -79,7 +80,7 @@
     });
     document.getElementById('progress').textContent = total ? ('أنجزت ' + doneCount + ' من ' + total) : '';
   }
-  fetch('tasks.json', {cache:'no-store'})
+  fetch(DATA_URL, {cache:'no-store'})
     .then(function(r){ if(!r.ok) throw new Error('bad status'); return r.json(); })
     .then(render)
     .catch(function(){
